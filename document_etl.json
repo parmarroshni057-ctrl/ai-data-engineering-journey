@@ -1,0 +1,7 @@
+[
+    {"file_name": "invoice.pdf", "status": "processed"},
+    "invalid_record",
+    {"file_name": "report.pdf", "status": "pending"},
+    123,
+    {"file_name": "contract.pdf"}
+]

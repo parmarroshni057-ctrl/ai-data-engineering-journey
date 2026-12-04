@@ -1,8 +1,10 @@
 [
+    "invalid_record",
+    123,
     {
-        "file_name": "contract.pdf"
-    },
-    {
-        "status": "failed"
+        "document": {
+            "file_name": "contract.pdf"
+        },
+        "reason": "Missing required field: 'status'"
     }
 ]

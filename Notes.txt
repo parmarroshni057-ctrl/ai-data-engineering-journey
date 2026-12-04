@@ -56,4 +56,42 @@ w - write - create or overwrite a file
 a - append - add contents at the end of an existing file
 x - exclusive creation - creates a file, fails if the file already exists
 
+Understanding logging :
 
+first import the logging class - import logging
+
+use the basic config - logging.basicConfig
+
+determine the logging level - level =logging.INFO, level = logging.DEBUG etc
+
+with each level, there is a order of messages that can be filtered, 
+
+with debug- you can view all the logging levels - debug, info, warning, error, critical/FATAL
+with info - you can only view info, warning, error, critical/fatal
+
+Rule - A message is displayed when its severity is greater than or equal to the configured logging threshold.
+
+Logging levels :
+
+INFO - Records normal events, such as starting a pipeline or completing processing.
+
+WARNING - Records unexpected situations that don't necessarily stop the pipeline, such as a rejected document.
+
+ERROR - Records a failure, such as being unable to read an essential source file.
+
+Level	Numeric value	When to use
+DEBUG	10	Detailed diagnostic information for troubleshooting
+INFO	20	Normal operations, such as a pipeline starting
+WARNING	30	Something unexpected happened, but processing can continue
+ERROR	40	An operation failed
+CRITICAL / FATAL	50	A severe failure that may prevent the application from continuing
+
+Data Validation: Use isinstance - a boolean valure - true or false
+
+document = {"file_name": "invoice.pdf"}
+
+print(isinstance(document, dict))
+
+isinstance(True, int) also returns True, because bool is a subclass of int in Python
+
+.strip() removes whitespace from the beginning and end of a string.

@@ -61,3 +61,7 @@ for document in documents:
 print(processed_count)  # Output: 2
 print(pending_count)  # Output: 1
 print(failed_count)  # Output: 2
+
+document = {"file_name": "invoice.pdf"}
+
+print(isinstance(document, dict))

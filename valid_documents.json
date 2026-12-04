@@ -6,9 +6,5 @@
     {
         "file_name": "report.pdf",
         "status": "pending"
-    },
-    {
-        "file_name": "receipt.pdf",
-        "status": "processed"
     }
 ]
